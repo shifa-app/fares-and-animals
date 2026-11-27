@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-ar="فارس والحيوانات — تطبيق تعليمي آمن للأطفال" data-en="Fares &amp; The Animals — Safe Learning App for Kids">فارس والحيوانات — تطبيق تعليمي آمن للأطفال</title>
+<meta name="description" data-ar="تطبيق «فارس والحيوانات» — مغامرة سفاري مبهجة تعلّم الأطفال أسماء الحيوانات وأصواتها. آمن للأطفال، مجاني بالكامل، بدون إعلانات، ويعمل بدون إنترنت." data-en="Fares &amp; The Animals — a joyful safari adventure teaching children animal names and sounds. Safe for kids, completely free, no ads, and works offline." content="تطبيق «فارس والحيوانات» — مغامرة سفاري مبهجة تعلّم الأطفال أسماء الحيوانات وأصواتها. آمن للأطفال، مجاني بالكامل، بدون إعلانات، ويعمل بدون إنترنت.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1B5E20;--forest-dark:#123F15;--vivid:#388E3C;--orange:#FF9800;--orange-dark:#E68900;--cream:#F6FBF6;--ink:#20301F;--muted:#5A6B58;--card-border:#DCE8DB}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Cairo","Segoe UI",Tahoma,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.9}
+a{color:var(--forest)}
+.topbar{background:var(--forest-dark);padding:10px 20px;text-align:end}
+.topbar button{background:var(--orange);color:#fff;border:0;border-radius:999px;padding:8px 22px;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.topbar button:hover{background:var(--orange-dark)}
+header{background:linear-gradient(160deg,var(--forest-dark),var(--forest) 55%,var(--vivid));color:#fff;text-align:center;padding:52px 20px 64px;border-bottom:5px solid var(--orange)}
+header img{width:min(320px,82vw);height:auto;margin-bottom:10px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+header h1{font-size:44px;font-weight:900;line-height:1.35;color:#fff}
+header p{font-size:19px;color:#E4F2E4;max-width:640px;margin:12px auto 0}
+.badge{display:inline-block;margin-top:20px;background:rgba(255,255,255,.14);border:1.5px solid var(--orange);color:#FFE0B2;border-radius:999px;padding:7px 20px;font-size:15px;font-weight:700}
+.quicknav{margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.quicknav a{display:inline-block;background:#fff;color:var(--forest);text-decoration:none;font-weight:700;font-size:16px;padding:10px 26px;border-radius:999px}
+.quicknav a:hover{background:var(--orange);color:#fff}
+main{max-width:880px;margin:0 auto;padding:0 20px 64px}
+h2.section{font-size:27px;color:var(--forest);text-align:center;margin:52px 0 8px;font-weight:900}
+.sub{text-align:center;color:var(--muted);margin-bottom:28px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--card-border);border-radius:18px;padding:24px;box-shadow:0 4px 14px rgba(27,94,32,.06)}
+.card .emoji{font-size:40px}
+.card h3{font-size:20px;color:var(--forest);margin:8px 0 6px;font-weight:700}
+.card p{font-size:15px;color:var(--muted)}
+.summary{background:#fff;border:1px solid var(--card-border);border-radius:18px;padding:26px 28px;margin-top:16px}
+.summary h3{font-size:20px;color:var(--forest);margin-bottom:8px}
+.summary p{font-size:16px;color:var(--muted);margin-bottom:14px}
+.btn{display:inline-block;background:var(--vivid);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:10px 28px;border-radius:999px}
+.btn:hover{background:var(--forest)}
+.support{text-align:center;background:var(--forest);color:#fff;border-radius:18px;padding:30px 24px;margin-top:52px}
+.support h2{font-size:24px;margin-bottom:8px}
+.support p{color:#DDEDDD;margin-bottom:16px}
+.support a.mail{color:#FFD28A;font-weight:700;font-size:18px;text-decoration:none;border-bottom:2px solid var(--orange)}
+footer{background:var(--forest-dark);color:#CFE3CF;text-align:center;padding:32px 20px;font-size:14px;line-height:2.1}
+footer strong{color:#FFD28A}
+@media(max-width:560px){header h1{font-size:32px}header p{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="topbar"><button id="langToggle" onclick="setLang(document.documentElement.lang==='ar'?'en':'ar')">English</button></div>
+<header>
+  <img src="logo.png" alt="فارس والحيوانات">
+  <h1 data-ar="فارس والحيوانات" data-en="Fares &amp; The Animals">فارس والحيوانات</h1>
+  <p data-ar="مغامرة سفاري مبهجة تعلّم الأطفال أسماء الحيوانات وأصواتها وجملاً بسيطة عنها — بأمان تام وبدون إعلانات." data-en="A joyful safari adventure that teaches children animal names, their sounds, and simple facts about them — completely safe and ad-free.">مغامرة سفاري مبهجة تعلّم الأطفال أسماء الحيوانات وأصواتها وجملاً بسيطة عنها — بأمان تام وبدون إعلانات.</p>
+  <span class="badge" data-ar="🦁 آمن للأطفال • بدون إعلانات • يعمل بدون إنترنت" data-en="🦁 Safe for kids • No ads • Works offline">🦁 آمن للأطفال • بدون إعلانات • يعمل بدون إنترنت</span>
+  <nav class="quicknav">
+    <a href="privacy.html" data-ar="سياسة الخصوصية" data-en="Privacy Policy">سياسة الخصوصية</a>
+    <a href="rights.html" data-ar="حقوق المطوّر" data-en="Developer Rights">حقوق المطوّر</a>
+    <a href="#support" data-ar="الدعم الفني" data-en="Technical Support">الدعم الفني</a>
+  </nav>
+</header>
+<main>
+  <h2 class="section" data-ar="ماذا يقدّم التطبيق لطفلك؟" data-en="What does the app offer your child?">ماذا يقدّم التطبيق لطفلك؟</h2>
+  <p class="sub" data-ar="تعلّم باللعب في بيئة آمنة ومبهجة." data-en="Learning through play in a safe and joyful environment.">تعلّم باللعب في بيئة آمنة ومبهجة.</p>
+  <div class="features">
+    <div class="card">
+      <div class="emoji">🔊</div>
+      <h3 data-ar="وضع الاستكشاف الصوتي" data-en="Voice Exploration Mode">وضع الاستكشاف الصوتي</h3>
+      <p data-ar="نطق أسماء الحيوانات بالتشكيل الصحيح وأصواتها الطبيعية وجمل تعريفية بسيطة للأطفال." data-en="Animal names pronounced with correct diacritics, their real natural sounds, and simple introductory sentences for children.">نطق أسماء الحيوانات بالتشكيل الصحيح وأصواتها الطبيعية وجمل تعريفية بسيطة للأطفال.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🎮</div>
+      <h3 data-ar="لعبة تخمين الصوت" data-en="Guess the Sound Game">لعبة تخمين الصوت</h3>
+      <p data-ar="تحدٍّ تفاعلي ممتع مع نجوم تشجيعية وعداد للحيوانات المتعلَّمة." data-en="A fun interactive challenge with encouraging stars and a counter of animals learned.">تحدٍّ تفاعلي ممتع مع نجوم تشجيعية وعداد للحيوانات المتعلَّمة.</p>
+    </div>
+    <div class="card">
+      <div class="emoji">🛡️</div>
+      <h3 data-ar="بيئة آمنة 100%" data-en="100% Safe Environment">بيئة آمنة 100%</h3>
+      <p data-ar="مجاني بالكامل، خالٍ من الإعلانات والمشتريات، ويعمل دون اتصال بالإنترنت." data-en="Completely free, with no ads or purchases, and works without an internet connection.">مجاني بالكامل، خالٍ من الإعلانات والمشتريات، ويعمل دون اتصال بالإنترنت.</p>
+    </div>
+  </div>
+
+  <h2 class="section" data-ar="الخصوصية والحقوق" data-en="Privacy &amp; Rights">الخصوصية والحقوق</h2>
+  <div class="summary">
+    <h3 data-ar="🔒 سياسة الخصوصية وأمان الأطفال" data-en="🔒 Privacy Policy &amp; Child Safety">🔒 سياسة الخصوصية وأمان الأطفال</h3>
+    <p data-ar="التطبيق يعالج جميع التفاعلات محلياً على جهازك فقط، ولا يجمع أو يرسل أي بيانات شخصية أو موقع جغرافي أو تسجيلات صوتية إلى أي جهة. النجوم والحيوانات المتعلَّمة تُحفظ على الجهاز فقط ويمكن مسحها في أي وقت." data-en="The app processes all interactions locally on your device only. It collects or sends no personal data, no location, and no voice recordings to anyone. Stars and learned animals are stored on the device only and can be cleared anytime.">التطبيق يعالج جميع التفاعلات محلياً على جهازك فقط، ولا يجمع أو يرسل أي بيانات شخصية أو موقع جغرافي أو تسجيلات صوتية إلى أي جهة. النجوم والحيوانات المتعلَّمة تُحفظ على الجهاز فقط ويمكن مسحها في أي وقت.</p>
+    <a class="btn" href="privacy.html" data-ar="اقرأ سياسة الخصوصية كاملة" data-en="Read the full Privacy Policy">اقرأ سياسة الخصوصية كاملة</a>
+  </div>
+  <div class="summary">
+    <h3 data-ar="© حقوق المطوّر والملكية الفكرية" data-en="© Developer Rights &amp; Intellectual Property">© حقوق المطوّر والملكية الفكرية</h3>
+    <p data-ar="جميع الحقوق محفوظة © 2026 للمطوّر أسامة إبراهيم عبدالحكيم. التطبيق منتج تعليمي مجاني آمن للأطفال، ويُمنع نسخ الكود المصدري أو الهوية البصرية أو استغلالهما تجارياً دون إذن خطي مسبق." data-en="All rights reserved © 2026 to developer Osama Ibrahim Abdelhakim. The app is a free educational product, safe for children; copying the source code or visual identity or exploiting them commercially is prohibited without prior written permission.">جميع الحقوق محفوظة © 2026 للمطوّر أسامة إبراهيم عبدالحكيم. التطبيق منتج تعليمي مجاني آمن للأطفال، ويُمنع نسخ الكود المصدري أو الهوية البصرية أو استغلالهما تجارياً دون إذن خطي مسبق.</p>
+    <a class="btn" href="rights.html" data-ar="اقرأ صفحة الحقوق كاملة" data-en="Read the full Rights page">اقرأ صفحة الحقوق كاملة</a>
+  </div>
+
+  <section class="support" id="support">
+    <h2 data-ar="الدعم الفني" data-en="Technical Support">الدعم الفني</h2>
+    <p data-ar="لأي استفسار أو ملاحظة أو اقتراح، تواصل معنا عبر البريد الرسمي:" data-en="For any question, feedback, or suggestion, contact us at the official email:">لأي استفسار أو ملاحظة أو اقتراح، تواصل معنا عبر البريد الرسمي:</p>
+    <a class="mail" href="mailto:zakhamperfum@gmail.com">zakhamperfum@gmail.com</a>
+  </section>
+</main>
+<footer>
+  <strong data-ar="تطوير وتصميم: أسامة إبراهيم عبدالحكيم" data-en="Developed &amp; designed by: Osama Ibrahim Abdelhakim">تطوير وتصميم: أسامة إبراهيم عبدالحكيم</strong><br>
+  <span data-ar="جميع الحقوق محفوظة © 2026 للمطوّر أسامة إبراهيم عبدالحكيم — تطبيق «فارس والحيوانات» (Fares &amp; The Animals)." data-en="All rights reserved © 2026 to developer Osama Ibrahim Abdelhakim — Fares &amp; The Animals app.">جميع الحقوق محفوظة © 2026 للمطوّر أسامة إبراهيم عبدالحكيم — تطبيق «فارس والحيوانات» (Fares &amp; The Animals).</span>
+</footer>
+<script>
+function setLang(l){
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==='ar')?'rtl':'ltr';
+  document.querySelectorAll('[data-ar]').forEach(function(el){
+    if(el.tagName==='META'){el.setAttribute('content',l==='ar'?el.dataset.ar:el.dataset.en);}
+    else{el.textContent=(l==='ar')?el.dataset.ar:el.dataset.en;}
+  });
+  document.getElementById('langToggle').textContent=(l==='ar')?'English':'العربية';
+  try{localStorage.setItem('fa-lang',l);}catch(e){}
+}
+(function(){
+  try{var s=localStorage.getItem('fa-lang');if(s==='en'){setLang('en');}}catch(e){}
+})();
+</script>
+</body>
+</html>
